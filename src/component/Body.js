@@ -1,6 +1,6 @@
 import React from 'react';
 
-const Body = () => { // Header 컴포넌트
+const Body = (props) => { // Header 컴포넌트
   const number = 1;
   const number1 = 10;
   const number2 = 20;
@@ -12,6 +12,11 @@ const Body = () => { // Header 컴포넌트
     name : "홍길동",
     age : 27
   };
+  console.log(props);
+
+  const {name, age} = props; // 구조 분해 할당
+  console.log(name, age);
+
   return (
     <React.Fragment>
       <div className="test">
@@ -24,10 +29,11 @@ const Body = () => { // Header 컴포넌트
       <h3>{String(bool2)}</h3>
       <h3>이름 : {obj1.name}</h3>
       <h3>나이 : {obj1.age}</h3>
-      <input type="text" name="name"></input><input type="submit"></input>
       <h3>
         {number}는 {number % 2 === 0 ? "짝수" : "홀수"} 입니다.
       </h3>
+      <div>전달받은 props : name = {name}, age = {age}</div>
+      <button></button>
     </React.Fragment>
   );
 }
