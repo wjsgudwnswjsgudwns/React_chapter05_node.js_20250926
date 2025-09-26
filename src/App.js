@@ -4,7 +4,8 @@ import Footer from './component/Footer'
 // import Body from './component/Body'
 // import Body2 from './component/Body2'
 // import Join from './component/Join'
-import Body3 from './component/Body3'
+// import Body3 from './component/Body3'
+import Body4 from './component/Body4'
 import "./component/Body.css"
 
 // function ChildComp() { // body component에 전달할 component
@@ -30,7 +31,8 @@ function App() {
         </Body> */}
         {/* <Body2></Body2> */}
         {/* <Join></Join> */}
-          <Body3></Body3>
+          {/* <Body3></Body3> */}
+          <Body4></Body4>
         <Footer />
     </div>
   );
